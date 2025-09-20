@@ -1,0 +1,77 @@
+/* App specific styles */
+.app-dashboard {
+  min-height: 100vh;
+}
+
+.dashboard-header {
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.sidebar-left {
+  background: #fff;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  height: 100vh;
+  left: 0;
+  top: 0;
+  z-index: 1000;
+}
+
+.sidebar-right {
+  background: #fff;
+  box-shadow: -2px 0 8px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  height: 100vh;
+  right: 0;
+  top: 0;
+  z-index: 1000;
+}
+
+.kpi-card {
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.chart-container {
+  padding: 16px;
+}
+
+.activity-item {
+  padding: 8px;
+  background: #f9f9f9;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  background: #f9f9f9;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+/* Chart responsive styles */
+.recharts-wrapper {
+  width: 100% !important;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .sidebar-left,
+  .sidebar-right {
+    position: fixed;
+    z-index: 1000;
+  }
+  
+  .main-content {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+}
